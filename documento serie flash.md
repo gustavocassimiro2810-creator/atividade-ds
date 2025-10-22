@@ -4,3 +4,7 @@ Ao longo de suas nove temporadas, "The Flash" explorou uma vasta gama de enredos
 <img width="260" height="180" alt="image" src="https://github.com/user-attachments/assets/65e034e6-136f-4b22-80fd-8d2c748e4995" />
 
 Um dos grandes trunfos da série foi o seu elenco secundário, que conquistou o público com personagens carismáticos e bem desenvolvidos, como Iris West (Candice Patton), Caitlin Snow/Killer Frost (Danielle Panabaker), Cisco Ramon/Vibe (Carlos Valdes), e Joe West (Jesse L. Martin). A química entre os atores e o desenvolvimento das relações interpessoais deram à série um tom emocional e humano, equilibrando a ação com momentos mais íntimos e familiares.
+
+Com efeitos especiais impressionantes (especialmente para uma série televisiva), "The Flash" estabeleceu novos padrões de qualidade para produções do gênero, mesmo em meio às limitações orçamentárias da TV aberta. Ao longo dos anos, a série passou por altos e baixos, com temporadas mais aclamadas que outras, mas sempre mantendo uma base fiel de fãs.
+<img width="313" height="180" alt="image" src="https://github.com/user-attachments/assets/c5e10828-efa7-4956-84ba-b4fb81686129" />
+
