@@ -8,3 +8,5 @@ Um dos grandes trunfos da série foi o seu elenco secundário, que conquistou o 
 Com efeitos especiais impressionantes (especialmente para uma série televisiva), "The Flash" estabeleceu novos padrões de qualidade para produções do gênero, mesmo em meio às limitações orçamentárias da TV aberta. Ao longo dos anos, a série passou por altos e baixos, com temporadas mais aclamadas que outras, mas sempre mantendo uma base fiel de fãs.
 <img width="313" height="180" alt="image" src="https://github.com/user-attachments/assets/c5e10828-efa7-4956-84ba-b4fb81686129" />
 
+Além do entretenimento, "The Flash" também abordou temas sociais e existenciais, como perda, identidade, responsabilidade e sacrifício. Barry Allen representa um herói falho, mas persistente, que constantemente precisa escolher entre seu desejo pessoal e o bem maior. Esse conflito humano é o que torna a série mais do que apenas uma história de superpoderes: é uma jornada sobre amadurecimento, fé e esperança.
+
